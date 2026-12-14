@@ -30,3 +30,11 @@ cities = {
 }
 
 current_year = datetime.date.today().year
+
+# Which temperature column is used for the calculations.
+# The daily mean is not in the downloaded file - it is calculated in add_daily_mean().
+temperature_options = {
+    "Daily maximum": "temperature_2m_max (°C)",
+    "Daily minimum": "temperature_2m_min (°C)",
+    "Daily mean (max + min) / 2": "temperature_mean (°C)",
+}
